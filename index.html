@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mga Sampung Utos ng Pag-unlad sa Relasyon</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f5f5dc;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        h1 {
+            text-align: center;
+            color: #8b4513;
+            border-bottom: 2px solid #8b4513;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+        }
+        
+        .commandments-list {
+            list-style-type: none;
+            padding: 0;
+        }
+        
+        .commandment-item {
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            margin-bottom: 15px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            overflow: hidden;
+        }
+        
+        .commandment-item:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+        }
+        
+        .commandment-text {
+            padding: 20px;
+            font-size: 18px;
+            font-weight: bold;
+            color: #8b4513;
+        }
+        
+        .summary-container {
+            background-color: #e6e6fa;
+            padding: 20px;
+            border-top: 1px solid #ddd;
+            display: none;
+            animation: fadeIn 0.5s ease-in-out;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        .summary-title {
+            font-size: 16px;
+            font-weight: bold;
+            color: #555;
+            margin-bottom: 10px;
+        }
+        
+        .summary-text {
+            line-height: 1.6;
+            color: #333;
+        }
+        
+        .voice-indicator {
+            display: inline-block;
+            width: 12px;
+            height: 12px;
+            background-color: #ff4500;
+            border-radius: 50%;
+            margin-left: 10px;
+            animation: pulse 1.5s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { opacity: 1; }
+            50% { opacity: 0.5; }
+            100% { opacity: 1; }
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #666;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Mga Sampung Utos ng Pag-unlad sa Relasyon</h1>
+    
+    <ul class="commandments-list">
+        <li class="commandment-item" data-summary="Huwag mong balikan ang nakaraang relasyon na monogamiya o bigamiya. Ang paglilipat ay palaging mas mahusay kaysa sa pagbabalik. Ang nakaraan ay dapat manatiling nakaraan para makapunta ka sa bagong direksyon.">
+            <div class="commandment-text">1. Huwag Balikan ang Monogamiya at Bigamiya</div>
+        </li>
+        
+        <li class="commandment-item" data-summary="Alisin mo na sa isip mo ang iyong ex. Hindi sila nararapat na maulit sa iyong buhay. Ang pag-iisip sa kanila ay nagdudulot lamang ng pagkabigo at pagdurusa. Magpokus ka sa kasalukuyan at sa hinaharap.">
+            <div class="commandment-text">2. Alisin sa Isip ang Ex</div>
+        </li>
+        
+        <li class="commandment-item" data-summary="Hanapin mo ang mga bagong oportunidad. Maraming isda sa dagat, sabi nga. Huwag kang mag-alala tungkol sa mga nawawalang pagkakataon dahil sa mga dating relasyon. Ang mundo ay malaki at may maraming bagong tao na naghahanap din ng pag-ibig.">
+            <div class="commandment-text">3. Hanapin ang Bagong Oportunidad</div>
+        </li>
+        
+        <li class="commandment-item" data-summary="Kung siya ay nagbreak sayo, huwag kang magregret. Ang pag-regret ay hindi nakakatulong. Sa halip, tumingin ka sa harapan at hanapin ang mga bagong pagkakataon. Ang pag-move on ay isang desisyon na dapat gawin nang walang pag-aalinlangan.">
+            <div class="commandment-text">4. Huwag Mag-Regret sa Break</div>
+        </li>
+        
+        <li class="commandment-item" data-summary="Pagkatapos ng isang break, huwag kang maghanap ng rebound sa ikatlong partido. Ang rebound relationship ay madalas hindi matagumpay at maaaring magdulot ng mas maraming problema. Maghintay ka ng tamang oras at tamang tao bago lumipat sa bagong relasyon.">
+            <div class="commandment-text">5. Huwag Gumamit ng Rebound</div>
+        </li>
+        
+        <li class="commandment-item" data-summary="Kung siya ay nagsabi ng break ulit, huwag kang humaba ulit. Ang paulit-ulit na break ay nagpapakita ng kawalan ng respeto sa iyong damdamin. Huwag kang maghintay ng mas maraming pagdurusa. Magpasya ka na iwan na siya at huwag na ulitin ang kasalanan.">
+            <div class="commandment-text">6. Huwag Humaba sa Paulit-ulit na Break</div>
+        </li>
+        
+        <li class="commandment-item" data-summary="Magpokus ka sa iyong sarili at sa iyong bagong buhay. Huwag kang mag-alala tungkol sa mga dating relasyon. Ang pag-unlad ay nasa iyong kamay. Mag-aral ka ng bagong mga kasanayan at magtanim ng bagong mga relasyon na magbibigay sa iyo ng kasiyahan at pag-unlad.">
+            <div class="commandment-text">7. Magpokus sa Sarili at Bagong Buhay</div>
+        </li>
+        
+        <li class="commandment-item" data-summary="Huwag kang mag-alala tungkol sa mga dating kaibigan na nasa tabi niya. Ang tunay na kaibigan ay susuportahan ka kahit na wala siya. Huwag kang mag-alala tungkol sa mga bagay na hindi mo kontrolado. Magpokus ka sa iyong sariling kaligayahan.">
+            <div class="commandment-text">8. Huwag Mag-alala sa Dating Kaibigan</div>
+        </li>
+        
+        <li class="commandment-item" data-summary="Kung siya ay nangaliwa, huwag kang mag-alala. Ang pagkaliwa ay nagpapakita ng kawalan ng interes sa iyong parte. Huwag kang maghintay ng mas maraming pagdurusa. Magpasya ka na iwan na siya at huwag na ulitin ang kasalanan. Ang iyong dignidad ay mas mahalaga kaysa sa isang relasyon na hindi nagbibigay ng kasiyahan.">
+            <div class="commandment-text">9. Huwag Mag-alala sa Pagkaliwa</div>
+        </li>
+        
+        <li class="commandment-item" data-summary="Tumingin ka sa harapan at huwag sa nakaraan. Ang bagong taon ay isang bagong pagkakataon para sa iyong pag-unlad. Huwag kang mag-alala tungkol sa mga dating relasyon. Ang iyong hinaharap ay mas maliwanag at mas masaya kaysa sa iyong nakaraan. Magtiis ka at magpatuloy sa iyong pag-unlad.">
+            <div class="commandment-text">10. Tumingin sa Harapan, Hindi sa Nakaraan</div>
+        </li>
+    </ul>
+    
+    <div id="summary-display"></div>
+    
+    <footer>Klik sa anumang utos para ma-access ang detalye at pakinggan ang paliwanag</footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const commandmentItems = document.querySelectorAll('.commandment-item');
+            const summaryDisplay = document.getElementById('summary-display');
+            
+            // Initialize speech synthesis
+            const synth = window.speechSynthesis;
+            
+            commandmentItems.forEach(item => {
+                item.addEventListener('click', function() {
+                    const summaryText = this.getAttribute('data-summary');
+                    
+                    // Display summary
+                    summaryDisplay.innerHTML = `
+                        <div class="summary-container">
+                            <div class="summary-title">Paliwanag:</div>
+                            <div class="summary-text">${summaryText}</div>
+                            <span class="voice-indicator"></span>
+                        </div>
+                    `;
+                    
+                    // Read summary aloud
+                    if ('speechSynthesis' in window) {
+                        const utterance = new SpeechSynthesisUtterance(summaryText);
+                        
+                        // Configure voice settings
+                        utterance.rate = 0.9;
+                        utterance.pitch = 1;
+                        utterance.volume = 1;
+                        
+                        // Find an appropriate Tagalog voice
+                        const voices = synth.getVoices();
+                        const tagalogVoice = voices.find(voice => 
+                            voice.lang.includes('fil') || voice.lang.includes('tl')
+                        ) || voices[0];
+                        
+                        utterance.voice = tagalogVoice;
+                        
+                        // Cancel previous speech and speak
+                        synth.cancel();
+                        synth.speak(utterance);
+                    } else {
+                        alert('Sorry, ang iyong browser ay hindi suportahan ang text-to-speech na function.');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
